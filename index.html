@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md. Sahrier Alom | Roll: 407 | Form: Shimul</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#eef2ff',
+                            100: '#e0e7ff',
+                            500: '#6366f1',
+                            600: '#4f46e5',
+                            700: '#4338ca',
+                        },
+                        accent: {
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                        }
+                    },
+                    animation: {
+                        'blob': 'blob 7s infinite',
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        },
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 antialiased selection:bg-primary-500 selection:text-white overflow-x-hidden">
+
+    <!-- Top Identity Banner (Prominent at the very top) -->
+    <div class="bg-gradient-to-r from-primary-700 via-indigo-600 to-accent-600 text-white py-2 px-4 text-xs sm:text-sm font-medium shadow-sm relative z-50">
+        <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center space-x-2">
+                <span class="inline-block w-2 h-2 rounded-full bg-emerald-300 animate-pulse"></span>
+                <span class="font-semibold tracking-wide">Name: Md. Sahrier Alom</span>
+            </div>
+            <div class="flex items-center space-x-4 sm:space-x-6">
+                <span class="bg-white/15 backdrop-blur-sm px-2.5 py-0.5 rounded-full">Roll: <strong>407</strong></span>
+                <span class="bg-white/15 backdrop-blur-sm px-2.5 py-0.5 rounded-full">Form: <strong>Shimul</strong></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Glassmorphism Navigation -->
+    <header class="sticky top-0 z-40 backdrop-blur-md bg-white/75 dark:bg-slate-900/75 border-b border-slate-200/60 dark:border-slate-800/60 transition-colors duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Brand / Logo -->
+                <a href="#" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary-600 to-accent-500 flex items-center justify-center text-white font-display font-bold text-lg shadow-md group-hover:scale-105 transition-transform">
+                        SA
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-slate-900 dark:text-white text-base sm:text-lg block leading-none">Md. Sahrier Alom</span>
+                        <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Roll: 407 • Form: Shimul</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                    <a href="#about" class="text-slate-600 hover:text-primary-600 dark:text-slate-300 dark:hover:text-primary-400 transition-colors">About Me</a>
+                    <a href="#academics" class="text-slate-600 hover:text-primary-600 dark:text-slate-300 dark:hover:text-primary-400 transition-colors">Form Shimul</a>
+                    <a href="#skills" class="text-slate-600 hover:text-primary-600 dark:text-slate-300 dark:hover:text-primary-400 transition-colors">Skills & Interests</a>
+                    <a href="#contact" class="px-4 py-2 rounded-xl bg-primary-600 hover:bg-primary-700 text-white shadow-sm hover:shadow transition-all">Contact</a>
+                </nav>
+
+                <!-- Theme Toggle & Mobile Menu Button -->
+                <div class="flex items-center space-x-2">
+                    <button id="theme-toggle" aria-label="Toggle Dark Mode" class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                        <i id="theme-icon" class="fas fa-moon"></i>
+                    </button>
+                    <button id="mobile-menu-btn" aria-label="Open Menu" class="md:hidden p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 pt-2 pb-4 space-y-2">
+            <a href="#about" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">About Me</a>
+            <a href="#academics" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Form Shimul</a>
+            <a href="#skills" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Skills & Interests</a>
+            <a href="#contact" class="block px-3 py-2.5 rounded-xl text-base font-medium bg-primary-600 text-white text-center">Contact Me</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-12 pb-20 sm:pt-20 sm:pb-28 overflow-hidden">
+        <!-- Ambient Decorative Blobs -->
+        <div class="absolute top-0 -left-4 w-72 h-72 bg-primary-500/20 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob pointer-events-none"></div>
+        <div class="absolute top-10 -right-4 w-72 h-72 bg-accent-500/20 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob pointer-events-none" style="animation-delay: 2s;"></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column: Prominent Student Identity & Intro -->
+                <div class="lg:col-span-7 space-y-6 animate-fade-in-up">
+                    <!-- Highlighted Identity Pills -->
+                    <div class="inline-flex flex-wrap items-center gap-2 p-1.5 rounded-2xl bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                        <span class="px-3 py-1 rounded-xl bg-primary-600 text-white text-xs sm:text-sm font-semibold tracking-wide">
+                            Student Profile
+                        </span>
+                        <span class="px-3 py-1 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-medium">
+                            Roll: <strong class="text-primary-600 dark:text-primary-400">407</strong>
+                        </span>
+                        <span class="px-3 py-1 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-medium">
+                            Form: <strong class="text-accent-600 dark:text-accent-400">Shimul</strong>
+                        </span>
+                    </div>
+
+                    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+                        Hi, I'm <br class="hidden sm:inline">
+                        <span class="bg-clip-text text-transparent bg-gradient-to-r from-primary-600 via-indigo-500 to-accent-500">
+                            Md. Sahrier Alom
+                        </span>
+                    </h1>
+
+                    <p class="text-lg sm:text-xl text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
+                        A dedicated student of <span class="font-semibold text-slate-900 dark:text-white">Form Shimul</span> (Roll <span class="font-semibold text-slate-900 dark:text-white">407</span>), passionate about technology, creative problem-solving, and continuous academic growth.
+                    </p>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#about" class="px-6 py-3.5 rounded-2xl bg-primary-600 hover:bg-primary-700 text-white font-semibold shadow-lg shadow-primary-500/25 hover:-translate-y-0.5 transition-all flex items-center space-x-2">
+                            <span>Explore Portfolio</span>
+                            <i class="fas fa-arrow-right text-sm"></i>
+                        </a>
+                        <button onclick="copyStudentDetails()" class="px-6 py-3.5 rounded-2xl bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 font-semibold border border-slate-200 dark:border-slate-800 shadow-sm hover:-translate-y-0.5 transition-all flex items-center space-x-2">
+                            <i class="far fa-copy text-primary-500"></i>
+                            <span>Copy ID Info</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Column: Glassmorphism Student ID Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-primary-600 to-accent-500 rounded-3xl blur opacity-25"></div>
+                        <div class="relative rounded-3xl bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border border-slate-200/80 dark:border-slate-800 p-6 sm:p-8 shadow-xl">
+                            <div class="flex items-center justify-between border-b border-slate-200/70 dark:border-slate-800 pb-5 mb-6">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-primary-600 to-accent-500 flex items-center justify-center text-white text-xl font-bold shadow-md">
+                                        <i class="fas fa-user-graduate"></i>
+                                    </div>
+                                    <div>
+                                        <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Official Student Card</span>
+                                        <h2 class="font-display font-bold text-slate-900 dark:text-white text-lg">Academic Identity</h2>
+                                    </div>
+                                </div>
+                                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-400">
+                                    Active
+                                </span>
+                            </div>
+
+                            <!-- Avatar & Primary Info -->
+                            <div class="flex flex-col sm:flex-row items-center gap-5 mb-6">
+                                <img src="https://placehold.co/160x160/4f46e5/ffffff?text=SA" 
+                                     onerror="this.src='https://placehold.co/160x160/1e293b/ffffff?text=407'"
+                                     alt="Md. Sahrier Alom" 
+                                     class="w-24 h-24 rounded-2xl object-cover shadow-md border-2 border-primary-500/30">
+                                <div class="text-center sm:text-left">
+                                    <p class="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider font-semibold">Full Name</p>
+                                    <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mb-2">Md. Sahrier Alom</h3>
+                                    <div class="inline-flex items-center space-x-2 text-xs font-medium text-primary-600 dark:text-primary-400 bg-primary-50 dark:bg-primary-950/60 px-3 py-1 rounded-xl">
+                                        <i class="fas fa-award"></i>
+                                        <span>Form Shimul Scholar</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Key Metrics Grid -->
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-700/50">
+                                    <span class="text-xs text-slate-500 dark:text-slate-400 block mb-1">Roll Number</span>
+                                    <span class="font-display text-2xl font-extrabold text-primary-600 dark:text-primary-400">407</span>
+                                </div>
+                                <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-700/50">
+                                    <span class="text-xs text-slate-500 dark:text-slate-400 block mb-1">Assigned Form</span>
+                                    <span class="font-display text-2xl font-extrabold text-accent-600 dark:text-accent-400">Shimul</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-16 sm:py-24 bg-white dark:bg-slate-900/50 border-y border-slate-200/60 dark:border-slate-800/60">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-14">
+                <span class="text-primary-600 dark:text-primary-400 font-semibold text-sm uppercase tracking-wider">About Me</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white mt-2">Driven by Curiosity & Excellence</h2>
+                <p class="text-slate-600 dark:text-slate-300 mt-4 leading-relaxed">
+                    Hello! I am <strong>Md. Sahrier Alom</strong> (Roll: <strong>407</strong>, Form: <strong>Shimul</strong>). I believe in combining disciplined study habits with creative exploration in web design, science, and collaborative teamwork.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200/70 dark:border-slate-800 hover:border-primary-500/50 transition-all group">
+                    <div class="w-12 h-12 rounded-2xl bg-primary-100 dark:bg-primary-950 text-primary-600 dark:text-primary-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mb-2">Focused Learner</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                        Maintaining strong academic standards in Form Shimul while exploring modern digital tools and analytical thinking.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200/70 dark:border-slate-800 hover:border-accent-500/50 transition-all group">
+                    <div class="w-12 h-12 rounded-2xl bg-accent-100 dark:bg-teal-950 text-accent-600 dark:text-accent-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mb-2">Creative Builder</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                        Enjoy crafting clean, responsive web interfaces and learning how modern software solves real-world problems.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200/70 dark:border-slate-800 hover:border-indigo-500/50 transition-all group">
+                    <div class="w-12 h-12 rounded-2xl bg-indigo-100 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mb-2">Team Spirit</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                        Actively participating in Form Shimul activities, group discussions, and peer mentorship with enthusiasm.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic & Form Shimul Highlights -->
+    <section id="academics" class="py-16 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-accent-600 dark:text-accent-400 font-semibold text-sm uppercase tracking-wider">Academic Journey</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white mt-2">Form Shimul Highlights</h2>
+                </div>
+                <div class="inline-flex items-center space-x-2 px-4 py-2 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm font-medium">
+                    <span class="text-slate-500 dark:text-slate-400">Roll No:</span>
+                    <span class="font-bold text-primary-600 dark:text-primary-400">407</span>
+                    <span class="text-slate-300 dark:text-slate-700">|</span>
+                    <span class="text-slate-500 dark:text-slate-400">Form:</span>
+                    <span class="font-bold text-accent-600 dark:text-accent-400">Shimul</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Highlight Item 1 -->
+                <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-start space-x-5">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-primary-500 to-indigo-600 text-white flex-shrink-0 flex items-center justify-center text-2xl shadow-md">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-primary-600 dark:text-primary-400">Core Academics</span>
+                        <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mt-1">Science & Mathematics Excellence</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mt-2 leading-relaxed">
+                            Consistent dedication to analytical subjects, laboratory experiments, and structured problem-solving representing Roll 407 in Form Shimul.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Highlight Item 2 -->
+                <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-start space-x-5">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-accent-500 to-emerald-600 text-white flex-shrink-0 flex items-center justify-center text-2xl shadow-md">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-accent-600 dark:text-accent-400">ICT & Digital Literacy</span>
+                        <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mt-1">Web Development & Computing</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mt-2 leading-relaxed">
+                            Building responsive HTML/CSS projects, exploring modern UI/UX design principles, and strengthening foundational programming logic.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Highlight Item 3 -->
+                <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-start space-x-5">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-600 text-white flex-shrink-0 flex items-center justify-center text-2xl shadow-md">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400">Co-Curricular</span>
+                        <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mt-1">Form Shimul Cultural & Debate</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mt-2 leading-relaxed">
+                            Active contributor to inter-form quizzes, public speaking events, and collaborative class initiatives.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Highlight Item 4 -->
+                <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-start space-x-5">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-purple-500 to-pink-600 text-white flex-shrink-0 flex items-center justify-center text-2xl shadow-md">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-purple-600 dark:text-purple-400">Innovation</span>
+                        <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mt-1">Science Fair & Project Showcase</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mt-2 leading-relaxed">
+                            Designing practical models and digital presentations that demonstrate real-world applications of classroom concepts.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Interests Section -->
+    <section id="skills" class="py-16 sm:py-24 bg-white dark:bg-slate-900/50 border-y border-slate-200/60 dark:border-slate-800/60">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-primary-600 dark:text-primary-400 font-semibold text-sm uppercase tracking-wider">Capabilities</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white mt-2">Skills & Personal Interests</h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+                <!-- Progress Bars -->
+                <div class="space-y-6 bg-slate-50 dark:bg-slate-900 p-6 sm:p-8 rounded-3xl border border-slate-200/70 dark:border-slate-800">
+                    <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mb-4">Core Proficiencies</h3>
+                    
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold mb-2">
+                            <span>HTML5 & Modern CSS</span>
+                            <span class="text-primary-600 dark:text-primary-400">90%</span>
+                        </div>
+                        <div class="w-full h-2.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-primary-600 to-accent-500 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold mb-2">
+                            <span>Mathematics & Analytical Logic</span>
+                            <span class="text-primary-600 dark:text-primary-400">92%</span>
+                        </div>
+                        <div class="w-full h-2.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-primary-600 to-accent-500 rounded-full" style="width: 92%"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold mb-2">
+                            <span>Creative Writing & Communication</span>
+                            <span class="text-primary-600 dark:text-primary-400">85%</span>
+                        </div>
+                        <div class="w-full h-2.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-primary-600 to-accent-500 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold mb-2">
+                            <span>Leadership & Teamwork (Form Shimul)</span>
+                            <span class="text-primary-600 dark:text-primary-400">88%</span>
+                        </div>
+                        <div class="w-full h-2.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-primary-600 to-accent-500 rounded-full" style="width: 88%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Interest Tags -->
+                <div class="space-y-6">
+                    <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white">Interests & Hobbies</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                        Beyond the classroom, I enjoy exploring diverse topics that sharpen creativity and keep me inspired every day. Click any interest below to highlight it!
+                    </p>
+                    <div id="interest-tags" class="flex flex-wrap gap-3">
+                        <button type="button" class="interest-btn px-4 py-2.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm font-medium hover:border-primary-500 transition-all flex items-center space-x-2 shadow-sm">
+                            <i class="fas fa-globe text-primary-500"></i>
+                            <span>Web Design</span>
+                        </button>
+                        <button type="button" class="interest-btn px-4 py-2.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm font-medium hover:border-primary-500 transition-all flex items-center space-x-2 shadow-sm">
+                            <i class="fas fa-atom text-accent-500"></i>
+                            <span>Space & Physics</span>
+                        </button>
+                        <button type="button" class="interest-btn px-4 py-2.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm font-medium hover:border-primary-500 transition-all flex items-center space-x-2 shadow-sm">
+                            <i class="fas fa-chess text-amber-500"></i>
+                            <span>Strategic Chess</span>
+                        </button>
+                        <button type="button" class="interest-btn px-4 py-2.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm font-medium hover:border-primary-500 transition-all flex items-center space-x-2 shadow-sm">
+                            <i class="fas fa-book text-indigo-500"></i>
+                            <span>Science Fiction</span>
+                        </button>
+                        <button type="button" class="interest-btn px-4 py-2.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm font-medium hover:border-primary-500 transition-all flex items-center space-x-2 shadow-sm">
+                            <i class="fas fa-camera text-pink-500"></i>
+                            <span>Photography</span>
+                        </button>
+                        <button type="button" class="interest-btn px-4 py-2.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm font-medium hover:border-primary-500 transition-all flex items-center space-x-2 shadow-sm">
+                            <i class="fas fa-futbol text-emerald-500"></i>
+                            <span>Football & Sports</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Message Section -->
+    <section id="contact" class="py-16 sm:py-24">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-6 sm:p-10 shadow-xl">
+                <div class="text-center max-w-xl mx-auto mb-8">
+                    <span class="text-primary-600 dark:text-primary-400 font-semibold text-sm uppercase tracking-wider">Get In Touch</span>
+                    <h2 class="font-display text-3xl font-bold text-slate-900 dark:text-white mt-2">Send a Message</h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm mt-2">
+                        Want to connect with <strong>Md. Sahrier Alom</strong> (Roll: 407, Form: Shimul) regarding a project or study group? Leave a note below!
+                    </p>
+                </div>
+
+                <form id="contact-form" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="sender-name" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">Your Name</label>
+                            <input type="text" id="sender-name" required placeholder="Enter your name"
+                                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-primary-500 text-sm">
+                        </div>
+                        <div>
+                            <label for="sender-form" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">Your Form / Email</label>
+                            <input type="text" id="sender-form" required placeholder="e.g., Form Shimul or email"
+                                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-primary-500 text-sm">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="sender-message" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">Message</label>
+                        <textarea id="sender-message" rows="4" required placeholder="Write your message for Md. Sahrier Alom..."
+                            class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-primary-500 text-sm"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-primary-600 to-accent-600 hover:from-primary-700 hover:to-accent-700 text-white font-semibold shadow-lg shadow-primary-500/20 transition-all flex items-center justify-center space-x-2">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane text-sm"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-slate-950 border-t border-slate-200/80 dark:border-slate-800 py-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
+            <div class="font-medium text-slate-700 dark:text-slate-200">
+                Md. Sahrier Alom <span class="mx-2 text-slate-300 dark:text-slate-700">•</span> Roll: 407 <span class="mx-2 text-slate-300 dark:text-slate-700">•</span> Form: Shimul
+            </div>
+            <div>
+                &copy; <span id="current-year"></span> All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Toast Notification Box (Replaces alert()) -->
+    <div id="toast-box" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-5 py-3.5 rounded-2xl shadow-2xl flex items-center space-x-3 border border-slate-700 dark:border-slate-200">
+            <i id="toast-icon" class="fas fa-check-circle text-emerald-400 dark:text-emerald-600 text-lg"></i>
+            <span id="toast-message" class="text-sm font-medium">Action completed!</span>
+        </div>
+    </div>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // Set Current Year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Toast Notification Helper
+        let toastTimeout;
+        function showToast(message) {
+            const toastBox = document.getElementById('toast-box');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.textContent = message;
+            
+            toastBox.classList.remove('translate-y-24', 'opacity-0');
+            toastBox.classList.add('translate-y-0', 'opacity-100');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toastBox.classList.remove('translate-y-0', 'opacity-100');
+                toastBox.classList.add('translate-y-24', 'opacity-0');
+            }, 3200);
+        }
+
+        // Copy Student Details using fallback execCommand for iframe compatibility
+        function copyStudentDetails() {
+            const textToCopy = "Name: Md. Sahrier Alom | Roll: 407 | Form: Shimul";
+            const tempInput = document.createElement("textarea");
+            tempInput.value = textToCopy;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand("copy");
+                showToast("Copied: " + textToCopy);
+            } catch (err) {
+                showToast("Unable to copy details.");
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // Dark / Light Mode Toggle
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        const htmlEl = document.documentElement;
+
+        themeToggleBtn.addEventListener('click', () => {
+            htmlEl.classList.toggle('dark');
+            if (htmlEl.classList.contains('dark')) {
+                themeIcon.classList.remove('fa-moon');
+                themeIcon.classList.add('fa-sun');
+            } else {
+                themeIcon.classList.remove('fa-sun');
+                themeIcon.classList.add('fa-moon');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Interactive Interest Tags
+        document.querySelectorAll('.interest-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                btn.classList.toggle('ring-2');
+                btn.classList.toggle('ring-primary-500');
+                btn.classList.toggle('bg-primary-50');
+                btn.classList.toggle('dark:bg-primary-950/60');
+            });
+        });
+
+        // Contact Form Submission Handler
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const sender = document.getElementById('sender-name').value.trim();
+            showToast(`Thank you, ${sender}! Your message for Md. Sahrier Alom (Roll: 407) has been sent.`);
+            this.reset();
+        });
+    </script>
+</body>
+</html>
